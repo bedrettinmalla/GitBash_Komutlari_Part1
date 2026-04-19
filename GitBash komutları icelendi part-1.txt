@@ -1,0 +1,88 @@
+
+BEDR Computer@bedocan MINGW64 ~
+$ cd ~/OneDrive/Desktop/test
+
+BEDR Computer@bedocan MINGW64 ~/OneDrive/Desktop/test (master)
+$ pwd
+/c/Users/Ram Computer/OneDrive/Desktop/test
+
+BEDR Computer@bedocan MINGW64 ~/OneDrive/Desktop/test (master)
+$ git status
+On branch master
+
+No commits yet
+
+Changes to be committed:
+  (use "git rm --cached <file>..." to unstage)
+        new file:   test
+        new file:   test2.txt
+
+
+BEDR Computer@bedocan MINGW64 ~/OneDrive/Desktop/test (master)
+$ git add.
+git: 'add.' is not a git command. See 'git --help'.
+
+The most similar command is
+        add
+
+BEDR Computer@bedocan MINGW64 ~/OneDrive/Desktop/test (master)
+$ git commit -m "test ve test2 dosyaları oluşturuldu "
+[master (root-commit) fc15292] test ve test2 dosyaları oluşturuldu
+ 2 files changed, 0 insertions(+), 0 deletions(-)
+ create mode 100644 test
+ create mode 100644 test2.txt
+
+BEDR Computer@bedocan MINGW64 ~/OneDrive/Desktop/test (master)
+$ git  status
+On branch master
+Changes not staged for commit:
+  (use "git add <file>..." to update what will be committed)
+  (use "git restore <file>..." to discard changes in working directory)
+        modified:   test
+        modified:   test2.txt
+
+no changes added to commit (use "git add" and/or "git commit -a")
+
+BEDR Computer@bedocan MINGW64 ~/OneDrive/Desktop/test (master)
+$ git add .
+
+BEDR Computer@bedocan MINGW64 ~/OneDrive/Desktop/test (master)
+$ git status
+On branch master
+Changes to be committed:
+  (use "git restore --staged <file>..." to unstage)
+        modified:   test
+        modified:   test2.txt
+
+
+BEDR Computer@bedocan MINGW64 ~/OneDrive/Desktop/test (master)
+$ git commit -m "test ve test2 dosyalarına yazı yazıldı"
+[master 80d1a4d] test ve test2 dosyalarına yazı yazıldı
+ 2 files changed, 2 insertions(+)
+
+BEDR Computer@bedocan MINGW64 ~/OneDrive/Desktop/test (master)
+$ git status
+On branch master
+nothing to commit, working tree clean
+
+BEDR Computer@bedocan MINGW64 ~/OneDrive/Desktop/test (master)
+$ git log
+commit 80d1a4d55adaa82d5d44e54e9e8c71aae1b738da (HEAD -> master)
+Author: Bedrettin <bedrettincagatay47@gmail.com>
+Date:   Sun Apr 19 20:33:40 2026 +0300
+
+    test ve test2 dosyalarına yazı yazıldı
+
+commit fc15292ee1b3506068f79cec9b568dfba8812494
+Author: Bedrettin <bedrettincagatay47@gmail.com>
+Date:   Sun Apr 19 20:30:31 2026 +0300
+
+    test ve test2 dosyaları oluşturuldu
+
+BEDR Computer@bedocan MINGW64 ~/OneDrive/Desktop/test (master)
+$ git log --oneline
+80d1a4d (HEAD -> master) test ve test2 dosyalarına yazı yazıldı
+fc15292 test ve test2 dosyaları oluşturuldu
+
+BEDR Computer@bedocan MINGW64 ~/OneDrive/Desktop/test (master)
+$
